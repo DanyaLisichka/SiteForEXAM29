@@ -1,0 +1,43 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f4f6f9;color:#162338;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main,nav,footer{width:min(1140px,93%);margin:auto}
+header{background:#122439}
+nav,nav a,.line,.filter form{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+nav{height:74px;color:#c7d4e4;font-size:14px}
+nav a{font-size:23px;letter-spacing:-.7px;color:white;gap:10px}
+nav span{padding-left:16px;border-left:1px solid #536174}
+main{padding-top:46px}
+.line{justify-content:space-between;margin-bottom:24px}
+h1{font-size:clamp(26px,4vw,36px);letter-spacing:-1px;margin:0}
+a{color:#006e64;text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+section{background:white;border:1px solid #dfe5ec;border-radius:16px;box-shadow:0 4px 14px #15233a06;overflow:hidden}
+button,.button,input,select{font:inherit;border:1px solid #ccd5de;border-radius:8px;padding:10px 15px;background:white;color:inherit}
+button,.button{background:#007568;color:white;font-weight:600;cursor:pointer;border-color:transparent}
+.secondary{background:#e5f4f1;color:#006658}
+button:hover,.button:hover{background:#005e55;color:white;text-decoration:none}
+.filter{padding:22px;margin:0}
+.filter form{gap:12px}
+select{min-width:170px}
+footer,.filter span{color:#607084;font-size:14px}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+th,td{padding:20px 16px;border-top:1px solid #e7ebf0;white-space:nowrap}
+td:first-child,td:nth-child(2){white-space:normal;overflow-wrap:anywhere;min-width:120px;max-width:290px}
+td:first-child,th:first-child{padding-left:24px}
+th{padding-block:13px;font-size:13px;background:#f7f9fc;color:#526278}
+tr:hover{background:#fafcfd}
+.badge{display:inline-block;border-radius:18px;background:#def6eb;color:#096748;padding:5px 11px;font-size:13px;font-weight:600}
+.badge:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-right:7px}
+.expired{background:#fcece6;color:#994225}
+footer{padding:20px 0}
+.editor{max-width:610px;margin:auto}
+.editor h1{margin:18px 0}
+.editor section{padding:clamp(18px,4vw,32px)}
+.editor label,output{display:block;margin-bottom:20px;font-weight:600}
+input:not([type=hidden]){display:block;width:100%;margin-top:7px;font-weight:400}
+.dates{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+output,[role=status]{color:#006658;overflow-wrap:anywhere}
+[role=alert]{color:#aa3417}
+.editor button{margin-right:16px}
+@media(max-width:600px){main{padding-top:24px}.dates{display:block}nav span{font-size:12px}.filter{padding:16px}td{padding:14px}}
