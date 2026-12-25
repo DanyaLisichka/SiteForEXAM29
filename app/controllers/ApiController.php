@@ -1,12 +1,13 @@
 <?php
 class ApiController extends Controller
 {
-    public function products(): void
+    public function places(): void
     {
-        if (isset($_GET['brand']) && !is_string($_GET['brand'])) {
-            $this->json(['error'=>'Укажите один бренд'], 400);
+        $type = field($_GET, 'type');
+        if (isset($_GET['type']) && (!is_string($_GET['type']) || ($type !== '' && !in_array($type, Workspace::TYPES, true)))) {
+            $this->json(['error'=>'Неизвестный тип места'], 400);
             return;
         }
-        $this->json((new Product())->getAll(field($_GET, 'brand')));
+        $this->json((new Workspace('places'))->rows($type));
     }
 }
